@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reingewinn": {
+      "type": "http",
+      "url": "https://reingewinn.malte-boehm.dev/mcp"
+    }
+  }
+}

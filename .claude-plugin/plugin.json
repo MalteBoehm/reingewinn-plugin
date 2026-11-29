@@ -9,9 +9,16 @@
     "url": "https://reingewinn.malte-boehm.dev/?lang=en"
   },
   "homepage": "https://reingewinn.malte-boehm.dev/anleitungen/ki-assistent-verbinden?lang=en",
+  "repository": "https://github.com/MalteBoehm/reingewinn-plugin",
   "license": "MIT",
-  "keywords": ["shopify", "profit", "net profit", "contribution margin", "ecommerce", "analytics"],
-  "icon": "./logo.png",
+  "keywords": [
+    "shopify",
+    "profit",
+    "net profit",
+    "contribution margin",
+    "ecommerce",
+    "analytics"
+  ],
   "documentationUrl": "https://reingewinn.malte-boehm.dev/anleitungen/ki-assistent-verbinden?lang=en",
   "supportUrl": "https://reingewinn.malte-boehm.dev/anleitungen/ki-assistent-verbinden?lang=en#hilfe",
   "privacyPolicyUrl": "https://reingewinn.malte-boehm.dev/privacy",

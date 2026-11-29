@@ -1,1 +1,0 @@
-{"$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json","name":"reingewinn","version":"1.0.0","description":"Read-only access to the net profit of a Shopify shop as calculated by the Reingewinn app: profit and loss for a period, profit per day, per product or variant, and per order.","author":{"name":"Malte Böhm Online Marketing"}}

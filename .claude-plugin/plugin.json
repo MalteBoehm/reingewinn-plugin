@@ -1,0 +1,19 @@
+{
+  "name": "reingewinn",
+  "displayName": "Reingewinn Profit Tracker",
+  "version": "1.0.0",
+  "description": "Ask Claude about the net profit of your Shopify shop: profit and loss, profit per day, per product and per order, calculated by the Reingewinn app. Read-only.",
+  "author": {
+    "name": "Malte Böhm Online Marketing",
+    "email": "kontakt@malte-boehm.dev",
+    "url": "https://reingewinn.malte-boehm.dev/?lang=en"
+  },
+  "homepage": "https://reingewinn.malte-boehm.dev/anleitungen/ki-assistent-verbinden?lang=en",
+  "license": "MIT",
+  "keywords": ["shopify", "profit", "net profit", "contribution margin", "ecommerce", "analytics"],
+  "icon": "./logo.png",
+  "documentationUrl": "https://reingewinn.malte-boehm.dev/anleitungen/ki-assistent-verbinden?lang=en",
+  "supportUrl": "https://reingewinn.malte-boehm.dev/anleitungen/ki-assistent-verbinden?lang=en#hilfe",
+  "privacyPolicyUrl": "https://reingewinn.malte-boehm.dev/privacy",
+  "termsOfServiceUrl": "https://reingewinn.malte-boehm.dev/nutzungsbedingungen?lang=en"
+}

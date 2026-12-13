@@ -4,8 +4,8 @@ Reingewinn is a Shopify app that calculates the net profit of a shop from its or
 
 ## What the plugin contains
 
-- `.mcp.json`: one remote MCP server, `https://reingewinn.malte-boehm.dev/mcp` (streamable HTTP, OAuth 2.1 with dynamic client registration and PKCE). The plugin contains no credentials. You sign in with your shop the first time Claude uses the server.
-- `skills/profit-check`: instructions for Claude on how to use the four tools and explain the results.
+- One remote MCP server, run by Reingewinn (streamable HTTP, OAuth 2.1 with dynamic client registration and PKCE). You sign in with your shop the first time Claude uses the server.
+- The skill profit-check: instructions for Claude on how to use the four tools and explain the results.
 - The app icon, an image file that no code uses.
 
 The plugin runs no local code. The only network traffic is between Claude and the Reingewinn server above.
@@ -21,7 +21,7 @@ The tools cannot change orders, products, costs or settings.
 
 ## Requirements
 
-- The Reingewinn app installed in your Shopify shop with Reingewinn Pro: https://apps.shopify.com/reingewinn
+- The Reingewinn app in your Shopify shop, with a plan that includes access for AI assistants: https://apps.shopify.com/reingewinn
 - You approve every connection in the Shopify admin and can disconnect it there at any time.
 
 ## Example questions
@@ -40,4 +40,4 @@ Guide and help: https://reingewinn.malte-boehm.dev/anleitungen/ki-assistent-verb
 
 ## License
 
-MIT, see `LICENSE`.
+MIT, see the LICENSE file.

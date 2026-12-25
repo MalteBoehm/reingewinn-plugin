@@ -8,14 +8,14 @@ Use the read-only Reingewinn tools to answer the merchant's question with real n
 
 ## If the Reingewinn tools are not available
 
-The tools (`get_profit_summary` and the others) only appear after the merchant has connected their shop. If they are missing, or the Reingewinn server asks for sign-in, do not estimate numbers and do not ask for an export instead. Give the merchant these steps:
+The tools (`get_profit_summary` and the others) only work after the merchant has connected their shop. If you do not see them, search your available tools for them first: they can be loaded on demand. If they are still missing, or the Reingewinn server asks for sign-in, do not estimate numbers and do not ask for an export instead. Give the merchant these steps:
 
-1. Reingewinn must be installed in the Shopify shop. It is a Shopify app with a free plan: https://apps.shopify.com/reingewinn. After installing, the merchant opens it once in the Shopify admin so that it imports the orders.
-2. Connect Reingewinn in Claude. In Claude Code: run `/mcp`, choose `reingewinn` and sign in. In the Claude apps: connect Reingewinn in the connector settings, or accept the sign-in prompt when it appears.
+1. The shop needs the Reingewinn app. It is a Shopify app: the merchant finds it in the Shopify App Store by searching for "Reingewinn" and adds it to the shop. Then they open it once in the Shopify admin so that it imports the orders. The free plan shows figures for shops with at most 50 orders in the current and in the previous calendar month; larger shops need Reingewinn Pro.
+2. Connect Reingewinn in Claude. In Claude Code: open the MCP menu, choose reingewinn and sign in. In the Claude apps: open this plugin from your plugins and connect Reingewinn under Connectors, or sign in when Claude asks. On Team and Enterprise plans an Owner adds the connector first.
 3. On the Reingewinn page that opens, enter the shop, for example my-shop.myshopify.com, and approve the connection in the Shopify admin.
 4. Ask the question again.
 
-If Shopify says that the app is not installed, the merchant installs it there and then starts the connection again. Which plans include access for AI assistants, and what to do when something fails, is in the guide: https://reingewinn.malte-boehm.dev/anleitungen/ki-assistent-verbinden?lang=en
+If Shopify says that the shop does not have the app, the merchant adds it there, opens it once so that it imports the orders, and then starts the connection again in Claude. Do not make up web addresses. The links to the App Store page and to the guide (plans, help when something fails) are in the README of this plugin, which the plugin directory shows as its description.
 
 ## With the tools connected
 

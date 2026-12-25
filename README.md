@@ -21,14 +21,15 @@ The tools cannot change orders, products, costs or settings.
 
 ## Requirements
 
-- The Reingewinn app in your Shopify shop. Install it first: https://apps.shopify.com/reingewinn
-- Reingewinn has a free plan. Access for AI assistants is included in the free plan through February 28, 2027, and in Reingewinn Pro after that.
+- The Reingewinn app in your Shopify shop. Get it first from the Shopify App Store: https://apps.shopify.com/reingewinn
+- Reingewinn has a free plan. It shows figures for shops with at most 50 orders in the current and in the previous calendar month; above that you need Reingewinn Pro.
+- Access for AI assistants is included in the free plan through February 28, 2027, and in Reingewinn Pro after that.
 - You approve every connection in the Shopify admin and can disconnect it there at any time.
 
 ## First steps
 
-1. Install Reingewinn in your Shopify shop and open it once, so that it imports your orders.
-2. Install this plugin and connect Reingewinn when Claude asks you to sign in.
+1. Add Reingewinn to your Shopify shop and open it once, so that it imports your orders.
+2. Add this plugin and connect Reingewinn. In the Claude apps: open the plugin from your plugins and connect Reingewinn under Connectors. In Claude Code: open the MCP menu, choose reingewinn and sign in.
 3. Enter your shop on the Reingewinn page that opens, then approve the connection in the Shopify admin.
 4. Ask one of the example questions below.
 

@@ -4,7 +4,7 @@ Reingewinn is a Shopify app that calculates the net profit of a shop from its or
 
 ## What the plugin contains
 
-- One remote MCP server, run by Reingewinn (streamable HTTP, OAuth 2.1 with dynamic client registration and PKCE). You sign in with your shop the first time Claude uses the server.
+- One remote MCP server, run by Reingewinn (streamable HTTP, OAuth 2.1 with dynamic client registration and PKCE). You sign in with your shop when you connect the server.
 - The skill profit-check: instructions for Claude on how to use the four tools and explain the results.
 - The app icon, an image file that no code uses.
 
@@ -23,13 +23,13 @@ The tools cannot change orders, products, costs or settings.
 
 - The Reingewinn app in your Shopify shop. Get it first from the Shopify App Store: https://apps.shopify.com/reingewinn
 - Reingewinn has a free plan. It shows figures for shops with at most 50 orders in the current and in the previous calendar month; above that you need Reingewinn Pro.
-- Access for AI assistants is included in the free plan through February 28, 2027, and in Reingewinn Pro after that.
+- Reingewinn Pro always includes access for AI assistants. The free plan includes it through February 28, 2027.
 - You approve every connection in the Shopify admin and can disconnect it there at any time.
 
 ## First steps
 
 1. Add Reingewinn to your Shopify shop and open it once, so that it imports your orders.
-2. Add this plugin and connect Reingewinn. In the Claude apps: open the plugin from your plugins and connect Reingewinn under Connectors. In Claude Code: open the MCP menu, choose reingewinn and sign in.
+2. Add this plugin and connect Reingewinn. In the Claude apps: open the plugin from your plugins and connect Reingewinn under Connectors. On Team and Enterprise plans an Owner adds the connector first. In Claude Code: open the MCP menu, choose reingewinn and sign in.
 3. Enter your shop on the Reingewinn page that opens, then approve the connection in the Shopify admin.
 4. Ask one of the example questions below.
 

@@ -8,14 +8,14 @@ Use the read-only Reingewinn tools to answer the merchant's question with real n
 
 ## If the Reingewinn tools are not available
 
-The tools (`get_profit_summary` and the others) only work after the merchant has connected their shop. If you do not see them, search your available tools for them first: they can be loaded on demand. If they are still missing, or the Reingewinn server asks for sign-in, do not estimate numbers and do not ask for an export instead. Give the merchant these steps:
+The tools (`get_profit_summary` and the others) only work after the merchant has connected their shop. If you do not see them, search your available tools for them first: they can be loaded on demand. If they are still missing, or the Reingewinn server asks for sign-in, do not estimate numbers and do not ask for an export instead. If the merchant gives you their own data, for example a CSV file, you can work with it; say that these figures do not come from Reingewinn. Otherwise give the merchant these steps. If the merchant already has the app in the shop, start at step 2:
 
-1. The shop needs the Reingewinn app. It is a Shopify app: the merchant finds it in the Shopify App Store by searching for "Reingewinn" and adds it to the shop. Then they open it once in the Shopify admin so that it imports the orders. The free plan shows figures for shops with at most 50 orders in the current and in the previous calendar month; larger shops need Reingewinn Pro.
+1. The shop needs the Reingewinn app. It is a Shopify app: the merchant finds it in the Shopify App Store by searching for "Reingewinn" and adds it to the shop. Then they open it once in the Shopify admin so that it imports the orders. The free plan shows figures for shops with at most 50 orders in the current and in the previous calendar month; larger shops need Reingewinn Pro. Reingewinn Pro always includes access for AI assistants; in the free plan this access is limited in time.
 2. Connect Reingewinn in Claude. In Claude Code: open the MCP menu, choose reingewinn and sign in. In the Claude apps: open this plugin from your plugins and connect Reingewinn under Connectors, or sign in when Claude asks. On Team and Enterprise plans an Owner adds the connector first.
 3. On the Reingewinn page that opens, enter the shop, for example my-shop.myshopify.com, and approve the connection in the Shopify admin.
 4. Ask the question again.
 
-If Shopify says that the shop does not have the app, the merchant adds it there, opens it once so that it imports the orders, and then starts the connection again in Claude. Do not make up web addresses. The links to the App Store page and to the guide (plans, help when something fails) are in the README of this plugin, which the plugin directory shows as its description.
+If Shopify says that the shop does not have the app, the merchant adds it there, opens it once so that it imports the orders, and then starts the connection again in Claude. Do not make up web addresses. The links to the App Store page and to the guide (plans, the date until which the free plan includes access for AI assistants, help when something fails) are in the README file in the root folder of this plugin. If you can read files, read it and give the merchant the links from there. If not, say that the page of this plugin in the Claude plugin directory shows them.
 
 ## With the tools connected
 

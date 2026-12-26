@@ -1,7 +1,7 @@
 {
   "name": "reingewinn",
   "displayName": "Reingewinn Profit Tracker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Ask Claude about the net profit of your Shopify shop: profit and loss, profit per day, per product and per order, calculated by the Reingewinn app. Read-only.",
   "author": {
     "name": "Malte Böhm Online Marketing",
